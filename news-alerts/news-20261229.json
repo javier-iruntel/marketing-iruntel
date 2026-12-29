@@ -1,0 +1,1777 @@
+{
+  "timestamp": "2026-12-29T20:23:31.381160",
+  "total_news": 340,
+  "total_alerts": 80,
+  "queries": [
+    "Ciberseguridad Gipuzkoa",
+    "Fibra caída",
+    "TicketBAI",
+    "Ransomware empresas",
+    "Telecomunicaciones Euskadi",
+    "IA pymes España"
+  ],
+  "alerts": [
+    {
+      "title": "El Incibe alerta sobre las estafas por WhatsApp y el uso de IA en Navidad: «Un mensaje bien escrito ",
+      "alert": "alerta",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Centro de Ciberseguridad Industrial de Gipuzkoa alerta del riesgo de robo de diseños y paradas de",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "NNEAT acelera su expansión y prepara una serie A tras validar su IA contra ciberataques - Expansión",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Los ciberataques alcanzan un récord en Euskadi y amenazan con abocar al cierre a las empresas - El D",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "700.000 euros en una semana, la factura del mayor ataque cibernético en Gipuzkoa - El Diario Vasco",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La Diputación de Gipuzkoa y varios ayuntamientos gipuzkoanos sufren un ciberataque masivo - Gobierno",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Gipuzkoa sufre 7.000 ciberestafas al año en plena ola de ataques en toda Europa - El Diario Vasco",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La inteligencia artificial dispara el número de ciberataques y añade nuevos riesgos a las empresas -",
+      "alert": "ataque",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Una avería \"grave\" de fibra óptica deja sin internet a cientos de clientes en San Sebastián - La Raz",
+      "alert": "avería",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Caída masiva de Movistar Empresas - eldiariocantabria.es",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Una caída de red provoca miles de avisos por fallos de conexión en Movistar, O2 y Digi - El Debate",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Digi sufre otra caída masiva en España y deja sin llamadas a miles de usuarios - Vozpopuli",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "El 112 vuelve a funcionar después de varias horas de caída total en varias zonas de España - ADSLZon",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Movistar sufre una caída de su ADSL y fibra dejando sin conexión a sus clientes durante una hora - E",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Redeia compensa la caída de sus ingresos regulados en España con el negocio internacional - EL PAÍS",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Vodafone España contiene la caída de ingresos y aumenta un 3,4% su rentabilidad en 2020 - EL PAÍS",
+      "alert": "caída",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Una avería masiva deja temporalmente sin internet a miles de clientes de R Cable - GaliciaPress",
+      "alert": "avería",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "La Hacienda vizcaína aprieta el cerco a los Bizum con multas del 250% de las cuotas sin declarar - E",
+      "alert": "multa",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Donostiako Piratak alerta de que el modelo de txosnas está en peligro - Noticias de Gipuzkoa",
+      "alert": "alerta",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Las víctimas de ransomware crecen un 19% en España - IT User",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 'ransomware' se dispara un 87 % a nivel global y las empresas españolas sufren 2.068 ciberataques",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las víctimas de ransomware crecen un 19% en España mientras la IA acelera el robo masivo de datos - ",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los ciberataques a empresas españolas crecen un 13% en octubre - Silicon",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España sufre el 3% de los ataques de \"ransomware\", los secuestros de datos que ya operan 93 bandas c",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España, segundo país del mundo más atacado por ransomware: MasOrange responde con su propia filial d",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa española Mediapost, última víctima del grupo de ransomware Qilin - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Ahora se entiende por qué se habla tanto de ciberataques: el ransomware se ha disparado en España y ",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 81% de las empresas españolas víctimas de 'ransomware' sufre ataques repetidos: el 25% incluye am",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Indra confirma haber sufrido un ataque de ransomware, aunque \"con un impacto mínimo\" - Escudo Digita",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España ya es el sexto país más atacado por ransomware y los expertos recomiendan no pagar - Business",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa española de drones Umiles, víctima de uno de los grupos de ransomware más conocidos - Esc",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un grupo de ransomware pone a Acens en su punto de mira y se hace con 129 GB de información - Escudo",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo de ransomware Lockbit ataca a la consultora española OrekaIT - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La compañía de transportes Sertrans, víctima del grupo de ransomware The Gentlemen - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Una conocida empresa de alarmas, víctima del grupo de ransomware ShinyHunters - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Una firma de vigilancia privada, hackeada por la banda de ransomware The Gentlemen - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "EE.UU., Reino Unido y Alemania unen fuerzas contra SafePay, el grupo de ransomware que acecha a la i",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "ESET alerta de una oleada de falsos currículums utilizada para distribuir malware - IT User",
+      "alert": "alerta",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La biofarmacéutica española Diater, víctima de un supuesto ataque de ransomware - Escudo Digital",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo de ransomware Lynx ataca a la compañía española de TI OsSistemes - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo Qilin ransomware vuelve a fijarse en España para sus ciberataques - Escudo Digital",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España recibe tres ciberataques graves al día, con la industria local en el punto de mira - La Razón",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Pagar rescate por ransomware no asegura recuperar los archivos - Revista Emprendedores",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las empresas españolas reciben un 28% más de ataques que hace un año, según Check Point Research - C",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Ataques de ransomware afectan a varias empresas en España - ESET",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 64% de las empresas españolas que sufrió 'ransomware' pagó el rescate y casi la mitad fue atacada",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las empresas no pueden permitirse un apagón navideño: el ransomware ya sabe cuándo descansamos - Esc",
+      "alert": "apagón",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La mitad de las empresas españolas atacadas por ‘ransomware’ tarda una semana en recuperarse - COMPU",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las empresas sufren el 32,4% de los ciberataques registrados en España - El Economista",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Arrecian los ciberataques a las grandes empresas españolas - Computing BPS",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El ‘ransomware’ en el top global de ciberataques este 2025 - Redseguridad",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa española de RR.HH. Marlex sufre un ataque de ransomware - Escudo Digital",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Sólo algo más de la mitad de las pymes que pagan un rescate por ransomware recuperan sus datos - BPS",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Principales ciberataques en España en 2024 - BPS Channel Partner",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los ciberataques de ransomware se disparan un 61% en España - Silicon",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Principales ciberataques en España en 2023 - BPS Channel Partner",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La evolución del ‘ransomware’: del cifrado a la extorsión - COMPUTERWORLD ESPAÑA",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El ‘phishing’, el ‘malware’ y el ‘ransomware’ continúan siendo las mayores amenazas de cibersegurida",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Solo un 22% de empresas atacadas por ransomware logran recuperarse en menos de 12 horas - IT User",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "“La mitad de las empresas españolas han sufrido un ataque de ransomware” » MuySeguridad. Seguridad -",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa murciana Avance Agrícola, afectada por un ataque de ransomware - Escudo Digital",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "8 de cada 10 pymes españolas están en riesgo alto o muy alto de sufrir ciberataques - Escudo Digital",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los ciberataques marcan máximos históricos en España - Directivos y Gerentes",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España, en el Top 10 de países más afectados por Ransomware - Interempresas Media",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Más argumentos para descartar pagar un rescate de ransomware - Escudo Digital",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Ciberataques que matan a las empresas - EL PAÍS",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Así fue el impacto del ciberataque en España - EL PAÍS",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Investigan el ciberataque de 'ransomware' que afecta a varias empresas españolas - Atlántico",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El Gobierno confirma un ciberataque masivo a empresas españolas - EL PAÍS",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un nuevo ataque de 'ransomware' paraliza grandes empresas en todo el mundo - El Confidencial",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "‘Ransomware’, ‘adware’, ‘phishing’ y ‘wifi hacking’ los ciberataques más temidos por las empresas - ",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El Ministerio de Trabajo sufre un ciberataque, tres meses después de ser «hackeado» el SEPE - Cinco ",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un potente ciberataque afecta a grandes empresas de todo el mundo - EL PAÍS",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Así fue el primer ciberataque masivo que ha paralizado el mundo - El Confidencial",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los mayores ciberataques y brechas de datos de 2021 - Bit Life Media",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El ransomware que atacó a Telefónica se propaga: Wanna Decrypt0r deja KO varios hospitales en UK - X",
+      "alert": "ransomware",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Argentina ya toma precauciones por el ciberataque registrado en el mundo - Unidiversidad",
+      "alert": "ataque",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Auge y caída de Euskaltel: “Es inexplicable la evolución en los últimos años” - Crónica Vasca",
+      "alert": "caída",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La brecha en el uso de la IA amenaza la competitividad de las pymes - La Vanguardia",
+      "alert": "brecha",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Banco de España alerta de la brecha en la IA: las grandes empresas ya preparan despidos mientras ",
+      "alert": "brecha",
+      "topic": "IA pymes España"
+    }
+  ],
+  "all_news": [
+    {
+      "title": "Gipuzkoa refuerza la ciberseguridad industrial con más de 2 millones de euros - Noticias de Gipuzkoa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La ciberseguridad blinda la transformación digital de la industria vasca - Euskadi.eus",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Incibe alerta sobre las estafas por WhatsApp y el uso de IA en Navidad: «Un mensaje bien escrito ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Orbik Cybersecurity presenta su Visión 2030 para convertir Gipuzkoa en un referente europeo de ciber",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Centro de Ciberseguridad Industrial de Gipuzkoa alerta del riesgo de robo de diseños y paradas de",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "NNEAT acelera su expansión y prepara una serie A tras validar su IA contra ciberataques - Expansión",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La ciberseguridad blinda la transformación digital de la industria vasca - Noticias de Gipuzkoa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Los ciberataques alcanzan un récord en Euskadi y amenazan con abocar al cierre a las empresas - El D",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El impacto de la IA en la industria protagonizará Gipuzkoa IndustrySec 2026 - Estrategia Empresarial",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "EHU amplía su oferta para 2026-2027 con el nuevo grado de Ingeniería en Digitalización Industrial y ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Gobernanza destinará 10 millones a ciberseguridad para proteger infraestructuras y comunicaciones - ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Congreso CyberIndustry reunirá a más de 250 empresas y 50 expertos internacionales para abordar l",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Gobierno Vasco invertirá este año 14 millones para fortalecer la ciberseguridad de las pymes - Eu",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Orbik Cybersecurity de Arrasate abre una nueva fase de expansión tecnológica - Noticias de Gipuzkoa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "700.000 euros en una semana, la factura del mayor ataque cibernético en Gipuzkoa - El Diario Vasco",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La Diputación de Gipuzkoa y varios ayuntamientos gipuzkoanos sufren un ciberataque masivo - Gobierno",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "ORBIK CYBERSECURITY, primera start-up tecnológica que se transforma en cooperativa con el apoyo del ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La entrada de Vital en Ayesa amenaza con alejar de Gipuzkoa la sede de la tecnológica - El Diario Va",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Gipuzkoa sufre 7.000 ciberestafas al año en plena ola de ataques en toda Europa - El Diario Vasco",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "PwC gestionará proyectos de ciberseguridad en Euskadi que ascienden a 60 millones de los fondos euro",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El consejero de Seguridad y la Diputada General de Gipuzkoa participan en el Basque Segurtasun Foroa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Josu Erkoreka: Cyberzaintza nos ayudará a que Euskadi sea un referente en ciberseguridad dentro de l",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Los impulsores de la ciberseguridad - El Diario Vasco",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Gran celebración social del 50 Aniversario de la Facultad de Informática - EHU",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Orbik, la startup creada por Ikerlan para proveer de servicios de ciberseguridad a la industria - SP",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Eider Mendoza conoce los planes de crecimiento de Orbik Cybersecurity en su visita a Arrasate - TU L",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La Ertzaintza modifica su estructura con 'hackers' y una nueva unidad contra la violencia sobre la m",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Ayesa ratifica su arraigo con la apertura del mayor centro de ciberseguridad de Euskadi - Noticias d",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Decisiones adoptadas en la reunión del Consejo de Gobierno del 22 de marzo de 2022 - Gipuzkoako Foru",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La inteligencia artificial dispara el número de ciberataques y añade nuevos riesgos a las empresas -",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "ADI Data Center Euskadi y Sarenet, centros de datos punteros - Estrategia Empresarial",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Senvia Systems: tecnología de ciberseguridad desde Gipuzkoa para proteger lo más crítico - El Diario",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Los expertos en ciberseguridad coinciden: «El Black Friday y las navidades van a ser una mina de oro",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Más de 350 denuncias en Euskadi por intentos de estafas a través de WhatsApp - El Diario Vasco",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Orbik, la startup de Ikerlan que aporta ciberseguridad a la industria - Crónica Vasca",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Gipuzkoa presenta su Programa de Ayudas 2026 con un ambicioso plan para fortalecer el tejido empresa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Un alto cargo del Gobierno Vasco ficha por una inmobiliaria ligada a un caso coladero de fraude fisc",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El foro Cyberfront de San Sebastián presenta el primer nodo operativo de la futura Red de Hubs de Ci",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El centro de datos de Euskadi cierra la compra de su ubicación en Gipuzkoa - Noticias de Gipuzkoa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "“Desde BRTA desarrollamos tecnología en ciberseguridad, en especial para las PYMES, que son más vuln",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El acuerdo entre Ikerlan y Mondragon convierte a Orbik Cybersecurity en la primera start-up tecnológ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La Diputación Foral y el Gobierno Vasco renuevan su compromiso - Gipuzkoako Foru Aldundia",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Departamento de Industria contará con 676 millones de euros para fortalecer la industria vasca - ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Un fallo informático tumba durante cinco horas la web de Osakidetza - Noticias de Gipuzkoa",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Ayesa Digital prevé superar los 600 millones de ventas en el primer año de su nueva etapa - Cinco Dí",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Un consorcio vasco puja para comprar Ayesa, en la que se integra Ibermática - Deia",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La Ertzaintza advierte del fraude de las reservas de hotel: cómo detectarlo si te llega un mensaje d",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La torre cuántica de NanoGUNE impulsa a Donostia como polo europeo en fabricación de chips y ordenad",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Gobierno Vasco tumba el parque eólico Trekutz en Gipuzkoa - boletinbien.com",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "De un centro público en Hernani al alemán de Donostia: estos son los mejores colegios de Guipúzcoa, ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Javier Roquero, cofundador de Salto y CEO 2000-2024 de Salto Systems, se alza con el XXVIII Premio E",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Teknei prevé incrementar su facturación un 50% y alcanzar los 150 millones de euros este año - Cróni",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Ikerlan inaugura el laboratorio digital más avanzado del Estado - TU Lankide",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "San Sebastián derriba un complejo de ocio en desuso para crear un polo biotecnológico único en Españ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "La startup vasca CounterCraft cierra nueva ronda de 2 millones de euros con grandes fondos especiali",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Luz verde al parque eólico Basalgo en Gipuzkoa: 24,95 MW - boletinbien.com",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El Gobierno diseñará en Segovia los futuros estudios de FP - El Día de Segovia",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Licitaciones públicas NEXT GENERATION EU. Convocatorias abiertas zona norte - FER Federación de empr",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "'Aspiramos a seguir en La Moncloa y completar el Estatuto de Gernika' - EITB",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "XXII Congreso SPYRO: Una jornada para analizar porqué la digitalización ofrece más oportunidades de ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "El fabricante de software SPYRO afianza su posición y reúne a 200 profesionales en su XXII Congreso ",
+      "topic": "Ciberseguridad Gipuzkoa"
+    },
+    {
+      "title": "Una avería \"grave\" de fibra óptica deja sin internet a cientos de clientes en San Sebastián - La Raz",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "El 'viernes negro' aéreo en EE.UU. fue provocado por un cambio de cables de cobre a fibra óptica, se",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Caída masiva de Movistar Empresas - eldiariocantabria.es",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Una caída de red provoca miles de avisos por fallos de conexión en Movistar, O2 y Digi - El Debate",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Euskaltel ficha como CEO a la directiva de Ayesa Jasone Altuna - Expansión",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "La red de Movistar se cae en España y deja sin internet y móvil a miles de empresas - roams.es",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Digi sufre otra caída masiva en España y deja sin llamadas a miles de usuarios - Vozpopuli",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Una incidencia a nivel nacional de Movistar deja sin fibra y móvil a miles de pymes durante varias h",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Transportes sabía antes de la tragedia de Adamuz que el sistema para detectar vías rotas «no era fia",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Euskaltel estudia una mesa separada para negociar el ERE de MasOrange - Crónica Vasca",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "El 112 vuelve a funcionar después de varias horas de caída total en varias zonas de España - ADSLZon",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "MásMóvil ya es el dueño de Euskaltel - El Diario Vasco",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Movistar sufre una caída de su ADSL y fibra dejando sin conexión a sus clientes durante una hora - E",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "La empresa pública que enchufó a Jésica renovó elementos de seguridad del AVE Madrid-Sevilla - OkDia",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "MásOrange cambia el rumbo de Euskaltel con De las Fuentes como hombre fuerte - Crónica Vasca",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Euskaltel renueva su consejo tras la fusión de Orange y Másmóvil - Expansión",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Redeia compensa la caída de sus ingresos regulados en España con el negocio internacional - EL PAÍS",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Cómo consultar la cobertura de fibra de Digi Mobil - ADSLZone",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Vodafone España contiene la caída de ingresos y aumenta un 3,4% su rentabilidad en 2020 - EL PAÍS",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Una avería masiva deja temporalmente sin internet a miles de clientes de R Cable - GaliciaPress",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "Euskaltel se sube a la fibra de Orange para su expansión nacional: llega el quinto operador - Cinco ",
+      "topic": "Fibra caída"
+    },
+    {
+      "title": "La Hacienda de Gipuzkoa sólo impone 219 sanciones en cuatro años por incumplir con TicketBAI - El Di",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Orden Foral 64/2026, de 10 de febrero, por la que se modifica la - Noticias Jurídicas",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Hacienda refuerza con 31 personas los servicios de atención dirigidos a contribuyentes de TicketBAI ",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Guipúzcoa realizará mejoras en su aplicación para autónomos de facturación gratuita - Diario AyE",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Gipuzkoa aflora 190 millones en su ofensiva contra el fraude fiscal y pone el foco en criptomonedas ",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "La Diputación de Gipuzkoa mejorará FakturaBAI para autónomos y pequeñas empresas - Noticias de Gipuz",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Gipuzkoa aprueba nuevas medidas tributarias para fomentar la implantación voluntaria de la obligació",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "¿Cuál es la diferencia entre Batuz y TicketBAI y cuándo tengo que implementarlos en mi negocio? - Cá",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "¿Tienes dudas sobre TicketBai? En Cámara de Gipuzkoa te las resuelven - Onda Vasca",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "TicketBAI ofrece un mejor servicio al sector de actividades económicas - EAJ-PNV",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "TicketBAI pasa el examen con nota - El Diario Vasco",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Ticket BAI llegará a Gipuzkoa en enero de 2021 y arrancará con un colectivo de 1.000 contribuyentes ",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Gipuzkoa modifica sus los reglamentos de desarrollo de la Norma Foral General Tributaria - Fiscal Im",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "10.000 nuevos contribuyentes entran en el sistema TicketBai de la Diputación Foral de Gipuzkoa - Cad",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "“QR Factur” y “ZergaTwin” ganan el concurso de Ideas Innovadoras en Fiscalidad en las categorías de ",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Este lunes entra en funcionamiento en Gipuzkoa el nuevo servicio de atención presencial de TicketBAI",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Hacienda llama a los y las contribuyentes a acudir a sus oficinas y “salir de dudas” con TicketBAI -",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "«El TicketBai es muy sencillo» - El Diario Vasco",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Licitado el proyecto “LiburuBai, Libros de registro de actividades económicas para personas físicas”",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "“Asistente Inteligente de Fiscalidad para la Hacienda de Gipuzkoa” gana el concurso de Ideas Innovad",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Eider Mendoza apuesta por la implantación del TicketBai en las txosnas - El Diario Vasco",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Mendoza se pronuncia sobre las txosnas y TicketBai: \"Las entidades sin ánimo de lucro no están oblig",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Autónomos de Bizkaia mayores de 60 piden estar exentos de TicketBai como en Araba y Gipuzkoa - naiz:",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Gipuzkoa confirma inspecciones de Ticket Bai a «txosnas lucrativas» - naiz:",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "La EVE consigue el Protocolo de actuación del TicketBai (Parte 1) - HostelVending",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Entra hoy en vigor el TicketBai para la hostelería y el comercio - El Diario Vasco",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Gipuzkoa cuenta ya con 8.000 adscritos al sistema de control digital de facturas - Noticias de Gipuz",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "¿Deben las txosnas del recinto festivo funcionar con TicketBai? - EITB",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "TicketBai se estrena en las txosnas de Bilbao - Noticias de Gipuzkoa",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "¿Qué es TicketBai? ¿Qué límite hay para adherirse? ¿Cómo emito mis facturas? - elDiario.es",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "La Hacienda vizcaína aprieta el cerco a los Bizum con multas del 250% de las cuotas sin declarar - E",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Tres de cada cuatro autónomos guipuzcoanos quedarán exentos de declarar el IVA en 2025 - El Diario V",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Las txosnas de Euskadi avisan de que su modelo «peligra» por el TicketBai - El Diario Vasco",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Un TicketBAI contra pequeños comercios, agricultoras, txosnas y gaztetxes - El Salto",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "\"El TicketBai me ha dado el empujón final\" - Noticias de Gipuzkoa",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Donostiako Piratak alerta de que el modelo de txosnas está en peligro - Noticias de Gipuzkoa",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Más paz y menos impuestos en las txosnas de Bilbao - El Correo",
+      "topic": "TicketBAI"
+    },
+    {
+      "title": "Las víctimas de ransomware crecen un 19% en España - IT User",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 'ransomware' se dispara un 87 % a nivel global y las empresas españolas sufren 2.068 ciberataques",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las víctimas de ransomware crecen un 19% en España mientras la IA acelera el robo masivo de datos - ",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los ciberataques a empresas españolas crecen un 13% en octubre - Silicon",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España sufre el 3% de los ataques de \"ransomware\", los secuestros de datos que ya operan 93 bandas c",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España, segundo país del mundo más atacado por ransomware: MasOrange responde con su propia filial d",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa española Mediapost, última víctima del grupo de ransomware Qilin - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Ahora se entiende por qué se habla tanto de ciberataques: el ransomware se ha disparado en España y ",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 81% de las empresas españolas víctimas de 'ransomware' sufre ataques repetidos: el 25% incluye am",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Indra confirma haber sufrido un ataque de ransomware, aunque \"con un impacto mínimo\" - Escudo Digita",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España ya es el sexto país más atacado por ransomware y los expertos recomiendan no pagar - Business",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa española de drones Umiles, víctima de uno de los grupos de ransomware más conocidos - Esc",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un grupo de ransomware pone a Acens en su punto de mira y se hace con 129 GB de información - Escudo",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo de ransomware Lockbit ataca a la consultora española OrekaIT - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo de extorsión MAJINAHANASHI ataca a Grupo Caliche y amenaza con filtrar DNIs y carnets de co",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La compañía de transportes Sertrans, víctima del grupo de ransomware The Gentlemen - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Una conocida empresa de alarmas, víctima del grupo de ransomware ShinyHunters - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Una firma de vigilancia privada, hackeada por la banda de ransomware The Gentlemen - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "EE.UU., Reino Unido y Alemania unen fuerzas contra SafePay, el grupo de ransomware que acecha a la i",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "ESET alerta de una oleada de falsos currículums utilizada para distribuir malware - IT User",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La biofarmacéutica española Diater, víctima de un supuesto ataque de ransomware - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo de ransomware Lynx ataca a la compañía española de TI OsSistemes - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El grupo Qilin ransomware vuelve a fijarse en España para sus ciberataques - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España recibe tres ciberataques graves al día, con la industria local en el punto de mira - La Razón",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Pagar rescate por ransomware no asegura recuperar los archivos - Revista Emprendedores",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las empresas españolas reciben un 28% más de ataques que hace un año, según Check Point Research - C",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Ataques de ransomware afectan a varias empresas en España - ESET",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 64% de las empresas españolas que sufrió 'ransomware' pagó el rescate y casi la mitad fue atacada",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El 30% de las pymes ha sufrido un secuestro de datos y solo la mitad los recupera pagando - Diario A",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las empresas no pueden permitirse un apagón navideño: el ransomware ya sabe cuándo descansamos - Esc",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La mitad de las empresas españolas atacadas por ‘ransomware’ tarda una semana en recuperarse - COMPU",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Las empresas sufren el 32,4% de los ciberataques registrados en España - El Economista",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Arrecian los ciberataques a las grandes empresas españolas - Computing BPS",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El ‘ransomware’ en el top global de ciberataques este 2025 - Redseguridad",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa española de RR.HH. Marlex sufre un ataque de ransomware - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Sólo algo más de la mitad de las pymes que pagan un rescate por ransomware recuperan sus datos - BPS",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Principales ciberataques en España en 2024 - BPS Channel Partner",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los ciberataques de ransomware se disparan un 61% en España - Silicon",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Principales ciberataques en España en 2023 - BPS Channel Partner",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La evolución del ‘ransomware’: del cifrado a la extorsión - COMPUTERWORLD ESPAÑA",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El ‘phishing’, el ‘malware’ y el ‘ransomware’ continúan siendo las mayores amenazas de cibersegurida",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Solo un 22% de empresas atacadas por ransomware logran recuperarse en menos de 12 horas - IT User",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "“La mitad de las empresas españolas han sufrido un ataque de ransomware” » MuySeguridad. Seguridad -",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "La empresa murciana Avance Agrícola, afectada por un ataque de ransomware - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "8 de cada 10 pymes españolas están en riesgo alto o muy alto de sufrir ciberataques - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los ciberataques marcan máximos históricos en España - Directivos y Gerentes",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España, en el Top 10 de países más afectados por Ransomware - Interempresas Media",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Más argumentos para descartar pagar un rescate de ransomware - Escudo Digital",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Ciberataques que matan a las empresas - EL PAÍS",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "España es el séptimo país más afectado por intentos de extorsión - itreseller.es",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Así fue el impacto del ciberataque en España - EL PAÍS",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un nuevo malware del grupo cibercriminal Cuba que extrae información confidencial ataca en España - ",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Investigan el ciberataque de 'ransomware' que afecta a varias empresas españolas - Atlántico",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El Gobierno confirma un ciberataque masivo a empresas españolas - EL PAÍS",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un nuevo ataque de 'ransomware' paraliza grandes empresas en todo el mundo - El Confidencial",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "‘Ransomware’, ‘adware’, ‘phishing’ y ‘wifi hacking’ los ciberataques más temidos por las empresas - ",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Hackean la red interna de Telefónica y de otras grandes empresas españolas - El Mundo",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El Ministerio de Trabajo sufre un ciberataque, tres meses después de ser «hackeado» el SEPE - Cinco ",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Un potente ciberataque afecta a grandes empresas de todo el mundo - EL PAÍS",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Emotet, el malware que más afecta a las empresas españolas - Inout Viajes",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Así fue el primer ciberataque masivo que ha paralizado el mundo - El Confidencial",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Los mayores ciberataques y brechas de datos de 2021 - Bit Life Media",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "El ransomware que atacó a Telefónica se propaga: Wanna Decrypt0r deja KO varios hospitales en UK - X",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Argentina ya toma precauciones por el ciberataque registrado en el mundo - Unidiversidad",
+      "topic": "Ransomware empresas"
+    },
+    {
+      "title": "Alberto García Erauzkin comparte con Adype su experiencia directiva al frente de Euskaltel - Estrate",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Nueva Ley de Atención a la Clientela: más derechos y mejor protección para las personas consumidoras",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Vuelve Telekogaua, la gran cita del sector de las telecomunicaciones de Euskadi - Radio Popular de B",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "IDOM en la noche de las TICs de Euskadi – TelekoGaua 2024 - IDOM",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel o el agotamiento del modelo económico vasco - El Salto",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Juanan Goñi: \"En el segundo trimestre lanzaremos los servicios de telecomunicaciones para empresas\" ",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "«'Teleco' siempre ha tenido ese aura de carrera dura, trabajo fijo y buen futuro» - El Correo",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Irene Beltrán: “Nos faltan referentes femeninos en el sector de la ingeniería” - SPRI",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "MásMóvil lanza Guuk Telecom en Euskadi con el directivo que llevó Euskaltel a Bolsa - Cinco Días",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Elecnor Telecomunicaciones Araba en huelga - Izquierda diario.es",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La EIB premia los mejores trabajos de fin de grado y máster 2022-2023 en Telecomunicaciones y Sideru",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La integración de Gaia y Avic abre la puerta a nuevos mercados - Expansión",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel cumple 25 años de Euskadi al mundo - Panorama Audiovisual",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La absorción de Euskaltel por parte de MásMóvil enfrenta a Gobierno Vasco y oposición - La Vanguardi",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El prefijo 400 será obligatorio para todas las llamadas comerciales a partir de este sábado - Euskad",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El mercado de telecomunicaciones en España cierra 2025 con una \"mayor intensidad competitiva\", según",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Unanue: \"Nos extendemos a nivel internacional, pero queremos que la huella de Agile Content crezca e",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Guuk abre sus ofertas en Euskadi y Navarra desde 15 euros al mes en móvil - Cinco Días",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "MásOrange cambia el rumbo de Euskaltel con De las Fuentes como hombre fuerte - Crónica Vasca",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel remonta por su integración en MásMóvil tras una década de pérdidas - Crónica Vasca",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel renueva su consejo tras la fusión entre Orange y MásMóvil - Cinco Días",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Gastecom adquiere Freelan Intelcom para reforzar su presencia en la zona norte - Estrategia Empresar",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Jasone Altuna, directora general de Euskaltel: \"Arraigo es apostar por lo que contribuye a que Euska",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Auge y caída de Euskaltel: “Es inexplicable la evolución en los últimos años” - Crónica Vasca",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El Gobierno central destina más de 3,8 millones a acelerar la implantación de IA en empresas del Paí",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel despliega la última tecnología en conectividad en Euskadi y Navarra - El Economista",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El Parlamento de Gasteiz insta a Lakua a analizar la posible compra de acciones de Euskaltel - naiz:",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El Gobierno central cree que Multiverse Computing \"cambiará el país\" y refrenda su inversión de 60 m",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel lanza su nuevo servicio de luz y gas - Estrategia Empresarial",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Los perfiles laborales más demandados por las empresas vascas en 2024 - El Correo",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Gaia apuesta por alianzas, centros de innovación y oferta especializada - Expansión",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel pasa a manos de Orange tras comprar la francesa el 50% de MásOrange que no controlaba - Cr",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "MasOrange abrirá en Bilbao y con Euskaltel su segundo centro de enseñanza digital gratuita - Cinco D",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Las empresas del polígono más grande de Euskadi se preparan para convivir con la gran logística - Cr",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Euskaltel, 25 años haciendo historia en las telecomunicaciones vascas - Noticias de Gipuzkoa",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La Torre Iberdrola seduce a las empresas de informática de Bilbao - Gananzia",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "'Las empresas americanas nacen en garajes, las guipuzcoanas en carnicerías' - EITB",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La conexión eléctrica y a centros de datos acelera la expansión del parque tecnológico de Zamudio - ",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El Gobierno vasco ultima su compra de parte de Euskaltel para salvaguardar su 'arraigo' - Vozpopuli",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "José Miguel García: “No entraremos en la guerra de precios y sí en la calidad” - Cinco Días",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Góriz Telecomunicaciones: tecnología de proximidad para impulsar la transformación digital de las em",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Casi 20.000 consumidores presentaron una reclamación en Euskadi - El Mundo",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Carlos Martinez Jarabo, nuevo Director General de Telecomunicaciones y Seguridad de Revenga Smart So",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La 'Inditex de las telecomunicaciones' es guipuzcoana y se llama Ibercom - El Diario Vasco",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El grupo Aire adquiere la empresa española especializada en servicios gestionados y ciberseguridad T",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Imatel confía en volver a crecer un 7% en 2024 y sumar 350 nuevos clientes a su cartera de más de 5.",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Economía/Empresas.- Jiménez Belinchón producirá estructuras de telecomunicaciones y postes eléctrico",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Maite Arcos, directora general de Telecomunicaciones y Ordenación de los Servicios de Comunicación A",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Economía.- MásMóvil adquiere el operador de telecomunicaciones Neo y accede a una licencia de red 4G",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El presidente de GAIA afirma que la \"transformación digital es un factor clave de la competitividad\"",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "El CEO de Euskaltel sigue con los cambios en la directiva con el fichaje de Alfonso Enríquez - Cinco",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Jon Ander de las Fuentes deja la presidencia de Euskaltel y asume la dirección de estrategia en Kutx",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Manuel Monterrey asume la Dirección General de Industria y Telecomunicaciones - Europa Press",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Ericsson cierra su fábrica en el País Vasco y despide a 106 trabajadores - Cinco Días",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "¿Para qué quiere Amper una empresa de montajes industriales? - Gananzia",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Supercable, primera empresa en Atención al Cliente en el sector de las Telecomunicaciones, según un ",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "Así desarrolla Impulsa Telecom su actividad en el mercado andaluz de las telecomunicaciones - Stick ",
+      "topic": "Telecomunicaciones Euskadi"
+    },
+    {
+      "title": "La inteligencia artificial impulsa siete nuevos perfiles tecnológicos en España con salarios de hast",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Monkinet AI: gestión IT con IA para pymes desde Málaga - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Un tercio de las pymes andaluzas usa la IA en sus procesos - Canal Sur",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "AI Act para empresas: obligaciones y plazos en España - Bankinter",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Uso de inteligencia artificial en empresas españolas: el 70% de las grandes compañías ya la emplea f",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Estados Unidos, China y la inteligencia artificial: así afrontan las empresas españolas el comercio ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El VI Evento Anual de ICEX Alumni sitúa la IA y el talento en el centro de la competitividad interna",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La Cámara de Comercio impulsa el programa 'Cámaras IA' para acercar la inteligencia artificial a las",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "AMETIC y CEPYME piden vincular la IA en las pymes a procesos concretos y supervisados - La Ecuación ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La brecha en el uso de la IA amenaza la competitividad de las pymes - La Vanguardia",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Isaac Martín Barbero (Informa D&B): \"La inteligencia artificial va a suponer una gran oportunidad pa",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Vodafone lleva la tecnología de las multinacionales a más de 50.000 pymes españolas - Europa Press",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La paradoja de la IA en España: su uso en pymes se dobla, pero el 96% de las microempresas sigue fue",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Bonet insta a las pymes a \"dar un salto adelante\" para impulsar el crecimiento de España - El Día de",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La Cámara de Comercio de Alicante participa en el programa nacional Cámaras IA para acercar la intel",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La española Zinco levanta 23 millones para su IA de servicios profesionales para pymes - Cinco Días",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Inteligencia artificial y datos empresariales: claves para decidir mejor en 2027 - Empresa Actual",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial nos llevará lejos, la marca seguirá decidiendo adónde - Retail Actual",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Pymes: solo el 29,1% usa IA frente al 74,4% de las grandes - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Cámara de España y la Cámara de Ceuta lanzan Cámaras IA para impulsar la inteligencia artificial en ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "De un pueblo de Guadalajara a toda Europa gracias a la inteligencia artificial - La Voz del Tajo",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El nivel de digitalización de las pymes turísticas en España roza el 50% - Plan de Recuperación, Tra",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Sage destina 3,5 millones de euros para ayudar a las empresas españolas a incorporar la IA - Revista",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Eurostat: 33% de las empresas de la UE ya usa IA en 2026 - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Vodafone facilita a más de 50.000 pymes españolas servicios antes reservados a grandes empresas - De",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Las cámaras de Comercio lanzan Cámaras IA con una prueba piloto para 60 pymes - Demócrata",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Isaac Martín (Informa D&B): \"En un país de pymes, la IA es una oportunidad extraordinaria\" - Crónica",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Inteligencia artificial en las pymes: el 86,6 % aprecia mejoras de productividad, según un estudio p",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La transformación a medio cocinar de la IA en las empresas españolas - ABC",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Blastup Partner, la consultora madrileña que revoluciona la consultoría de Inteligencia Artificial y",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "José Luis Bonet (Cámara de Comercio de España): “Es imprescindible un plan de despliegue de intelige",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Ceuta y la Cámara de Comercio presentan \"Cámaras IA\": proyecto piloto para llevar la IA a todas las ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Más allá de ChatGPT: el reto de las pymes españolas para convertir la inteligencia artificial en pro",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Gobierno reparte 180 millones para acelerar la implantación de la Inteligencia Artificial en las ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Seis secretos de Amazon Ads para impulsar la publicidad de las pymes - PR Noticias",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Economía prepara una herramienta para que empresas y autónomos se relacionen con la Administración a",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 60% de las empresas españolas con inteligencia artificial sigue en fase de pruebas - 20 Minutos",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Las pymes españolas abrazan la IA, pero descuidan las políticas de uso - Revista Emprendedores",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Miles de autónomos y pymes tendrán un nuevo bono del Gobierno de España para incorporar inteligencia",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La adopción de IA en las pymes españolas alcanza el 4,1% - IT User",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La Cámara de España publica una guía práctica para ayudar a las pymes en la adopción de la IA - Cáma",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Pymes: 42% usa IA pero solo 12% la implementa de verdad - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial sigue sin llegar a las pymes industriales: solo el 4,1% la utiliza - El P",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Pedro Sánchez anuncia el Plan IA360 y promueve un acuerdo de país para el despliegue responsable, hu",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 97% de las pymes españolas ya usa inteligencia artificial en sus operaciones empresariales - IT U",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Banco de España señala los empleos que más preocupan a las grandes empresas por la inteligencia a",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Inteligencia artificial en el trabajo: cómo está cambiando las empresas y las profesiones - Diario S",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La IA apenas llega al 35% de las pymes, la mitad que a las grandes empresas - La Vanguardia",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial entra en terreno peligroso para los autónomos y pymes a partir de diciemb",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Cámara de España: ayudas de hasta el 85% para IA en pymes - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Sage destina 3,5 millones de euros a financiar proyectos de IA en pymes y asesorías en España - BPS ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 31% de las pymes españolas ya utiliza IA y ahorra más de 13 horas semanales a los emprendedores -",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Banco de España: IA no cambia empleo en 89% de empresas - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Hasta 3,5 millones en los Fondos Transformación IA de Sage para las pymes españolas - Radio Líder Ga",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "IA en empresas: del 33,6% que la usa al 3,1% que la domina - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Axonic SCP, la firma que automatiza pymes con IA - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Cómo las PYMEs pueden pasar de la adopción de la Inteligencia Artificial a un ROI real - Silicon",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial avanza en España, pero solo el 4,1 % de las pymes analizadas muestra un u",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El miedo a quedarse atrás dispara la inversión de las empresas en IA - RRHH Digital",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Sage destina 3,5 millones de euros a acelerar la adopción de IA en las pymes españolas - Directivos ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 60% de las grandes empresas operará con un modelo AI-first en 2029 - IT User",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El uso de la IA en las empresas vascas se triplica en tres años, pero no alcanza la media española -",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial no puede ser un privilegio de las grandes empresas - InfonorteDigital",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 60% de las empresas españolas con inteligencia artificial sigue en fase de pruebas - Europa Press",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La IA no destruye empleo en las empresas españolas: casi el 30% de las compañías agrícolas y de cons",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Banco de España alerta de la brecha en la IA: las grandes empresas ya preparan despidos mientras ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Seis soluciones de cuántica e IA para retos empresariales ganan el Santander X Global Challenge | Th",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Los errores que pueden hacer que una pyme gaste dinero en IA sin conseguir resultados - Diario AyE",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La Cámara de España presenta el proyecto Cámaras IA para impulsar la inteligencia artificial entre l",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Las pymes pueden aplicar la IA a su negocio en 30 días siguiendo una nueva guía de Cámara de España ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La IA en la gestión financiera de las pymes exige confianza, transparencia y control humano - Revist",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El uso de IA en pymes se duplica desde 2024 y alcanza el 35%, según el Banco de España - PressDigita",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Las pymes implantan IA antes que las grandes empresas pero no aumenta su rentabilidad - Diario AyE",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Andalucía: solo 3 de cada 10 empresas usan IA - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Israel Sanz Rueda: cómo hacer fiable la IA en tu pyme - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Gobierno movilizará 40 millones de euros para impulsar el desarrollo de modelos de inteligencia a",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Vodafone: IA y automatización para pymes en 6 ciudades - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 71% de las empresas utiliza la inteligencia artificial - La Tribuna de Cuenca",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Gobierno busca duplicar el uso de la IA en las empresas hasta el 55% en 2030 - El Economista",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La Oficina Acelera pyme de Aecim analiza el impacto de la inteligencia artificial en las pymes - Int",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "España, séptima potencia mundial en inteligencia artificial: así crecen la adopción, el talento y la",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Plan IA360: los puntos claves - BPS Channel Partner",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Solo el 6% de las empresas españolas usa la inteligencia artificial de verdad: el 60% sigue en prueb",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Hablemos en serio de la IA: ¿cuánto (y para qué) la usan las empresas españolas? - El Confidencial",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Sólo 1 de cada 4 empresas españolas goza de buena salud digital - Revista Emprendedores",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "10 casos de uso para aprovechar el potencial de la IA en RRHH - Revista Emprendedores",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Las pymes avanzan de conocer la IA a buscar aplicaciones concretas para sus negocios - metalesymaqui",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El Gobierno de España lanza un plan de 600 millones para impulsar la inteligencia artificial en pyme",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 97% de las pymes españolas ya utiliza la IA, pero la mayoría carece de normas de uso - Business I",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Red.es impulsa la Semana de la IA para acercar la inteligencia artificial a las pymes - esmartcity",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Agencias de IA en España: 5 opciones para tu empresa - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 70% de las grandes empresas en el Estado utilizan la IA - El Nacional.cat",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "IA en Canarias: el 17% de empresas la usa, vs 21% España - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "IA en pymes: el 4,1% la usa y el 6% ve impacto real - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial no puede ser un privilegio de las grandes empresas - Canarias7",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Sánchez lo confirma: habrá un nuevo bono para pymes y autónomos de 600 millones para la IA - Diario ",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "La inteligencia artificial aún se resiste en Extremadura: solo una de cada cuatro empresas la utiliz",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "El 31% de las pymes españolas ya utiliza IA y ahorra más de 13 horas semanales a los emprendedores -",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "Bankinter: la IA recorta 40% el tiempo en tareas rutinarias - El Ecosistema Startup",
+      "topic": "IA pymes España"
+    },
+    {
+      "title": "IndesIA urge a acelerar la adopción de la IA y a convertir su potencial en resultados e impacto real",
+      "topic": "IA pymes España"
+    }
+  ]
+}
