@@ -33,15 +33,21 @@ KEYWORDS_ALERTA = [
 
 from email.utils import parsedate_to_datetime
 
-MAX_DAYS = 3  # Solo noticias de los últimos 3 días
+# SOLO noticias de DICIEMBRE 2026 (mes actual)
+# No se admiten noticias de otros meses o años
 
 def parse_rss_date(date_str):
-    """Convierte fecha RSS a datetime. Tue, 29 Dec 2026 10:00:00 GMT"""
     try:
         dt = parsedate_to_datetime(date_str)
         return dt.replace(tzinfo=None)
     except:
         return None
+
+def is_current_month(dt):
+    """Solo acepta noticias del mes actual (diciembre 2026)"""
+    if dt is None:
+        return False
+    return dt.year == 2026 and dt.month == 12
 
 def fetch_google_news(query, topic):
     url = f"https://news.google.com/rss/search?q={query}&hl=es&gl=ES&ceid=ES:es"
@@ -50,26 +56,22 @@ def fetch_google_news(query, topic):
         if r.status_code != 200:
             return []
         root = ET.fromstring(r.content)
-        now = datetime.now()
         items = []
         for item in root.findall('.//item'):
             title = item.findtext('title', '')
             link = item.findtext('link', '')
             pubdate = item.findtext('pubDate', '')
             desc = item.findtext('description', '')
-            # Filtrar por fecha
+            # 🚨 FILTRO ESTRICTO: Solo diciembre 2026
             item_date = parse_rss_date(pubdate.strip())
-            if item_date:
-                days_ago = (now - item_date).days
-                if days_ago > MAX_DAYS:
-                    continue
+            if not is_current_month(item_date):
+                continue
             items.append({
                 'title': title.strip() if title else '',
                 'link': link.strip() if link else '',
                 'date': pubdate.strip() if pubdate else '',
                 'description': desc.strip()[:200] if desc else '',
                 'topic': topic,
-                'days_ago': days_ago if item_date else None,
             })
         return items
     except Exception as e:
