@@ -152,14 +152,44 @@ IRUNTEL SL compite en un mercado de **pymes tecnológicas locales** donde cada e
 
 ---
 
-### Competidor 5: Gastecom
+### Competidor 5: Gastecom ⚠️ ACTUALIZADO
 
-**Web:** gastecom.com
-**Estado:** Web muestra página por defecto del hosting — sin contenido activo
+**Web:** gastecom.es
+**Localización:** Donostia-San Sebastián (oficinas en Gipuzkoa, Bizkaia, Araba, Cantabria)
+**Años:** +30 años
 
-- Sin información disponible
-- Posiblemente inactivo o sin presencia digital
-- Nombre sugiere ubicación en Vitoria-Gasteiz
+**Posicionamiento y Mensaje**
+- **Claim:** "Telecomunicaciones para empresas. Ciberseguridad y soluciones IT."
+- **Target:** Empresas en Álava, Bizkaia, Gipuzkoa y Cantabria
+- **Diferenciador:** 30 años, operador integral + integrador IT, certificaciones ISO 9001, ISO 14001, ENS
+
+**Productos y Servicios** (catálogo muy completo):
+- Centralita virtual (3CX, Comunicaciones unificadas)
+- Fibra óptica + internet
+- Telefonía móvil y fija para empresas
+- Hosting y correo corporativo
+- WiFi profesional, Redes VPN, Redes GPON
+- Ciberseguridad: auditoría, backups, antivirus, recuperación de datos, EDR/XDR/SOC
+- Videovigilancia y control de accesos
+- Mantenimiento informático
+- Sistemas audiovisuales y sociosanitarios
+- Microsoft 365 + Agente IA
+- Certificaciones: ISO 9001, ISO 14001, ENS (Esquema Nacional de Seguridad)
+
+**Fortalezas:**
+- Catálogo extremadamente completo (telecom + IT + seguridad + IA)
+- 30+ años de experiencia
+- Certificaciones oficiales (ISO, ENS)
+- Presencia en varias provincias (Gipuzkoa, Bizkaia, Araba, Cantabria)
+- Centralita con 3CX (solución reconocida)
+- IA explícita en oferta (Agente IA + Microsoft 365 Copilot)
+- Blog activo con artículos técnicos
+
+**Debilidades:**
+- Empresa más grande y menos personalizada que Iruntel
+- No se menciona especialización en TicketBAI/asesorías
+- Catálogo amplio pero puede ser menos ágil que una pyme pequeña
+- Centralita 3CX (tercero, como Biguntek con NFON) vs CeCubo propia de Iruntel
 
 ---
 
@@ -219,26 +249,26 @@ Biguntek es el competidor más directo de IRUNTEL SL por su **catálogo de servi
 | **Biguntek** | Sede en Pamplona → menos reacción en Gipuzkoa. Sin CeCubo propia |
 | **Imatel** | Enfoque operador/wholesale, no atención IT presencial |
 | **Izarkom** | Sin servicios IT gestionados (solo conectividad) |
-| **Sonex/Gastecom** | Presencia digital nula o inexistente |
+| **Gastecom** | Catálogo muy amplio, menos ágil. Sin CeCubo propia (usan 3CX). Sin TicketBAI |
 
 ---
 
 ## 6. Recomendaciones Estratégicas
 
 ### Recomendación 1: Diferenciación por Nicho (Asesorías + TicketBAI)
-Ningún competidor de este grupo se ha especializado en asesorías fiscales y TicketBAI. Este es **el mayor diferenciador de Iruntel**. Refuerza el mensaje.
+Ningún competidor de este grupo se ha especializado en asesorías fiscales y TicketBAI. Gastecom tiene catálogo completo pero genérico. **El nicho asesorías es la mayor ventaja de Iruntel.**
 
-### Recomendación 2: Compite con Biguntek en servicio, no en tamaño
-Biguntek tiene más años, fibra propia y móvil. Pero Iruntel tiene CeCubo (centralita propia vs NFON de terceros) y presencia local en Gipuzkoa. Usa eso: **"Centralita propia, no revendida"**.
+### Recomendación 2: Centralita Propia (CeCubo) como Diferenciador
+Biguntek usa NFON, Gastecom usa 3CX — ambas de terceros. Iruntel tiene **CeCubo, su propia centralita VoIP**. Eso permite más flexibilidad, control y margen. "No revendemos, desarrollamos".
 
-### Recomendación 3: Ataca donde Biguntek no llega
-Biguntek está en Pamplona. Iruntel en Irún. El cliente de Hondarribia, Irún, Donostia no va a llamar a Pamplona para una urgencia informática. **Aprovecha la cercanía**.
+### Recomendación 3: Aprovecha la Cercanía Local
+Gastecom cubre 4 provincias (menos ágil). Biguntek está en Pamplona. Iruntel en Irún, con respuesta inmediata en Bidasoa y Donostialdea. **El cliente pequeño prefiere al técnico que llega en 30 minutos.**
 
-### Recomendación 4: Moderniza presencia digital
-Biguntek ya menciona IA en su web. Iruntel debería hacer lo mismo. Actualiza la web con casos de uso de IA (clasificación documental, asistentes virtuales) para no perder ese terreno.
+### Recomendación 4: Plantéate Certificaciones (ISO, ENS)
+Gastecom tiene ISO 9001, ISO 14001 y ENS. Esto les abre puertas. Iruntel debería evaluar obtener **certificación ENS** para competir en proyectos que lo exijan.
 
-### Recomendación 5: Productiza un Pack Anti-Biguntek
-Crea un pack cerrado para pymes que incluya: Centralita CeCubo + Mantenimiento preventivo + Backup + Ciberseguridad. Con precio claro y sin sorpresas. Biguntek no lo tiene así de claro.
+### Recomendación 5: Productiza IA + Centralita como Pack
+Gastecom ya ofrece Agente IA. Biguntek menciona IA. Iruntel tiene los casos de uso más claros: clasificación documental para asesorías, asistente normativo. **Productiza un pack "Centralita + IA Documental"** para asesorías. Nadie en el grupo lo ofrece.
 
 ---
 
