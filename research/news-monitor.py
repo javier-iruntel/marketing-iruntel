@@ -20,6 +20,9 @@ QUERIES = {
     "Ransomware empresas": "ransomware+empresas+Espa%C3%B1a",
     "Telecomunicaciones Euskadi": "telecomunicaciones+Euskadi+empresas",
     "IA pymes España": "inteligencia+artificial+pymes+Espa%C3%B1a",
+    "SPRI Ayudas Tecnología": "SPRI+subvenciones+tecnolog%C3%ADa+pymes",
+    "Licitaciones TIC Gipuzkoa": "contrataci%C3%B3n+p%C3%BAblica+Gipuzkoa+tecnolog%C3%ADa",
+    "Ayudas Ciberseguridad": "ayudas+ciberseguridad+empresas+Pa%C3%ADs+Vasco+2026",
 }
 
 KEYWORDS_ALERTA = [
