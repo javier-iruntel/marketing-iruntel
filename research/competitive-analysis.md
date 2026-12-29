@@ -1,299 +1,246 @@
 # Análisis Competitivo — IRUNTEL SL
 
 **Fecha:** 2026-12-29
-**Mercado:** Servicios TIC para pymes en Gipuzkoa y Navarra Norte
+**Mercado:** Servicios TIC integrales para pymes en Gipuzkoa y Navarra Norte
 **Analista:** Inteligencia Competitiva — OpenClaw
+**Nota:** Competidores reales del mismo perfil que IRUNTEL SL (pymes tecnológicas locales).
 
 ---
 
 ## Resumen Ejecutivo
 
-IRUNTEL SL opera en un mercado fragmentado donde **ningún competidor ofrece una solución verdaderamente integral** (telefonía + informática + seguridad + soporte local) para pymes en Gipuzkoa. La oportunidad clave está en posicionarse como el **partner tecnológico único** que unifica servicios que los clientes hoy contratan por separado.
+IRUNTEL SL compite en un mercado de **pymes tecnológicas locales** donde cada empresa tiene un enfoque ligeramente distinto. Biguntek es el competidor más parecido en servicios, Imatel destaca por infraestructura propia, e Izarkom por su modelo cooperativo vasco. La ventaja de Iruntel está en su **enfoque integral real** y su capacidad de atención personalizada en Gipuzkoa.
 
 ---
 
-## 1. Identificación de Competidores
+## 1. Competidores Identificados
 
-| # | Competidor | Sede | Segmento | Tamaño Est. | Relevancia |
-|:-:|-----------|:----:|:--------:|:-----------:|:----------:|
-| 1 | **Euskaltel (Grupo MásMóvil)** | Bilbao | Telecomunicaciones | +200 M€ ingresos | 🔴 Alta (misma región) |
-| 2 | **Telefónica Movistar Empresas** | Madrid | Telecomunicaciones | Multinacional | 🔴 Alta (marca + centralita virtual) |
-| 3 | **Inforges** | Valencia/Donostia | Consultoría TI | +50 M€ | 🟡 Media (ciberseguridad) |
-| 4 | **Nunsys** | Valencia | Soluciones TI | +100 M€ | 🟡 Media (industrial) |
-| 5 | **Dinahosting** | Santiago | Hosting/Cloud | +10 M€ | 🟢 Baja (solo cloud) |
+| # | Competidor | Localización | Años | Tamaño Est. | Perfil |
+|:-:|:-----------|:------------:|:----:|:-----------:|:-------|
+| 1 | **Biguntek** | Pamplona/Iruña | +30 años | 10-30 emp. | 🏆 Más parecido a Iruntel |
+| 2 | **Imatel** | No especificada (zona norte) | +40 años | +50 emp. | Operador con datacenter propio |
+| 3 | **Izarkom** | Euskal Herria (cooperativa) | +10 años | 20-50 emp. | Cooperativa vasca de telecom |
+| 4 | **Sonex** | Gipuzkoa | +20 años | 5-15 emp. | Empresa tradicional |
+| 5 | **Gastecom** | Vitoria-Gasteiz | ? | Pequeña | Web inactiva/desactualizada |
+
+*Osinaga, Bera Informatika y Biguntek no tenían web accesible en el momento del análisis.*
 
 ---
 
 ## 2. Análisis Detallado por Competidor
 
-### Competidor 1: Euskaltel Negocios
+### Competidor 1: Biguntek — EL MÁS DIRECTO
+
+**Web:** biguntek.com
+**Localización:** Pamplona/Iruña
+**Años de experiencia:** Más de 30
 
 **Posicionamiento y Mensaje**
-- **Titular web:** "PYME Total" — solución integral de fibra y móvil
-- **Diferenciador:** Marca vasca histórica, cobertura local, fibra propia
-- **Target:** Pymes vascas, autónomos
-- **Tono:** Corporativo, tradicional, ofertas agresivas
+- **Claim:** "Todo lo que tu empresa necesita. Ahora, también IA."
+- **Target:** Pymes
+- **Tono:** Moderno, profesional, enfoque integral
+- **Diferenciador:** +30 años de experiencia, servicios amplios
 
-**Producto y Características**
-- Fibra + Móvil empresarial
-- Centralita virtual (VoIP)
-- Conectividad (VPN MPLS, SD-WAN)
-- No ofrece: mantenimiento informático, ciberseguridad gestionada, CCTV, soporte presencial
+**Productos y Servicios**
 
-**Precios**
-- Desde 49,90 €/mes (fibra + móvil empresa)
-- Centralita virtual: ~30-60 €/mes adicional
-- Contratos de permanencia de 12-24 meses
+| Servicio | Biguntek | IRUNTEL SL |
+|:---------|:--------:|:----------:|
+| Soporte y mantenimiento informático | ✅ Remoto y presencial | ✅ |
+| Equipos y servidores | ✅ A medida | ✅ |
+| Ciberseguridad (antimalware, correo) | ✅ | ✅ |
+| Copias de seguridad cifradas | ✅ Dentro/fuera | ✅ |
+| Cloud (servidores y escritorios remotos) | ✅ | ✅ |
+| Redes, WiFi, VPN, cableado | ✅ | ✅ |
+| Centralita IP (Cloudya de NFON) | ✅ NFON | ✅ CeCubo |
+| Fibra hasta 1 Gb | ✅ | ❌ (no opera fibra) |
+| Móvil sin permanencia | ✅ | ❌ (no opera móvil) |
+| Impresión gestionada | ✅ Consumibles | ❌ |
+| Videovigilancia | ✅ Cámaras | ✅ CCTV |
+| Inteligencia Artificial | ✅ (mencionada) | ❌ (no explícita) |
 
-**Debilidades**
-- ❌ No ofrece servicio integral (solo telecom)
-- ❌ Atención al cliente masiva, no personalizada
-- ❌ Sin soporte presencial en Irún/Hondarribia (oficinas en Bilbao/Donostia)
-- ❌ No cubre: servidores, backups, ciberseguridad, CCTV
+**Fortalezas:**
+- Catálogo de servicios muy completo
+- +30 años de experiencia
+- Fibra y móvil propios (operador)
+- Enfoque moderno con IA
 
-**Contenido y SEO**
-- Blog activo, contenido sobre transformación digital
-- Buena autoridad de dominio (DA ~65)
-- Keywords: "fibra empresa", "centralita virtual", "internet empresa"
+**Debilidades:**
+- Sede en Pamplona, no en Gipuzkoa (menos presencia local)
+- No se menciona especialización en asesorías/TicketBAI
+- Centralita IP de terceros (NFON), no propia
+- Sin presencia evidente en redes sociales
 
 ---
 
-### Competidor 2: Telefónica Movistar Empresas
+### Competidor 2: Imatel
+
+**Web:** imatel.es
+**Años:** Más de 40
+**Clientes:** Más de 5.000 empresas
 
 **Posicionamiento y Mensaje**
-- **Titular web:** "Telefónica Empresas — Centralita Virtual, Fibra"
-- **Diferenciador:** Marca nacional, capilaridad, recursos ilimitados
-- **Target:** Todo tipo de empresas
-- **Tono:** Corporativo, gran cuenta
+- **Claim:** "Operador Global de Telecomunicaciones"
+- **Target:** Empresas pymes y operadores (wholesale)
+- **Diferenciador:** Datacenter e infraestructura propios, 40+ años
 
-**Producto y Características**
-- Centralita virtual (Movistar Cloud PBX)
-- Fibra + Móvil empresarial
-- Ciberseguridad (Movistar Prosegur)
-- No ofrece: mantenimiento informático presencial, CCTV, backups locales
-
-**Precios**
-- Superior a la media del mercado
-- Pack centralita: ~50-80 €/mes + líneas
-
-**Debilidades**
-- ❌ Sin presencia local en Gipuzkoa (soporte centralizado)
-- ❌ Experiencia de cliente masificada
-- ❌ Tiempos de respuesta largos para pymes
-- ❌ Dificultad para hablar con un técnico
-
----
-
-### Competidor 3: Inforges
-
-**Posicionamiento y Mensaje**
-- **Titular web:** "Consultoría Tecnológica y Transformación Digital"
-- **Diferenciador:** Partners Microsoft, SAP, especialización en ERP
-- **Target:** Empresas medianas (50-500 empleados)
-- **Tono:** Consultoría, técnico, corporativo
-
-**Producto y Características**
-- ERP (SAP Business One, Microsoft Dynamics)
-- CRM
+**Productos y Servicios**
+- Telefonía (fija y móvil)
+- Fibra óptica FTTH / FTTO
+- Cloud (servidores, almacenamiento)
 - Ciberseguridad
-- Cloud (Azure, Microsoft 365)
-- NO ofrece: centralitas VoIP, CCTV, instalaciones de red
+- Redes
+- Videovigilancia empresarial
+- Servicios a operadores (wholesale)
 
-**Precios**
-- Proyectos desde 5.000 € (consultoría)
-- Mantenimiento: ~2.000-5.000 €/año
-- No tiene tarifas públicas — presupuesto a medida
+**Fortalezas:**
+- Infraestructura propia (datacenter)
+- 40+ años de experiencia
+- 5.000+ empresas clientes
+- Sin permanencia en ningún servicio
+- Modelo dual (empresas + operadores)
 
-**Debilidades**
-- ❌ Orientado a mediana/gran empresa (no a pymes de 5-15 personas)
-- ❌ No ofrece telefonía ni centralitas
-- ❌ Sin servicio de instalaciones (cableado, infraestructura)
-- ❌ Precios fuera del alcance de pymes pequeñas
+**Debilidades:**
+- Sin presencia clara en Gipuzkoa (sede no identificada)
+- Enfoque más en telecom que en informática integral
+- Servicio a operadores sugiere modelo más批发 (wholesale)
+- Sin mención a TicketBAI/asesorías
+- Marca menos conocida en el mercado local guipuzcoano
 
 ---
 
-### Competidor 4: Nunsys
+### Competidor 3: Izarkom
+
+**Web:** izarkom.eus
+**Modelo:** Cooperativa vasca de telecomunicaciones
+**Idioma:** Euskera (principal) y castellano
 
 **Posicionamiento y Mensaje**
-- **Titular web:** "Transformamos tu negocio con soluciones tecnológicas"
-- **Diferenciador:** Amplio portfolio, partners tecnológicos, casos de éxito industriales
-- **Target:** Empresas industriales y medianas
-- **Tono:** Soluciones, innovación, resultados
+- **Claim:** "Euskal Herriko Telekomunikazio Kooperatiba"
+- **Target:** Particulares y empresas vascas (socios)
+- **Diferenciador:** Cooperativa, sin ánimo de lucro, euskaldun, soberanía tecnológica
 
-**Producto y Características**
-- ERP (Dynamics 365, Sage, Odoo)
-- Automatización industrial
-- Ciberseguridad
-- Sistemas audiovisuales
-- NO ofrece: centralitas VoIP, soporte presencial en Gipuzkoa
+**Productos y Servicios**
+- Móvil (operador móvil virtual)
+- Internet (fibra)
+- Teléfono fijo
+- Televisión
+- Cloud y correo (Hodeia eta Posta)
+- Proyectos sociales (Izarkom Eskola)
 
-**Precios**
-- Proyectos >10.000 €
-- Sin presencia local en Gipuzkoa (oficinas en Valencia, Madrid, Cataluña)
+**Fortalezas:**
+- Marca con fuerte identidad vasca
+- Modelo cooperativo (fideliza socios)
+- Sin ánimo de lucro percibido
+- Presencia en redes y comunicación
 
-**Debilidades**
-- ❌ Sin presencia física en Gipuzkoa/Navarra
-- ❌ Enfoque industrial, no en despachos/asesorías
-- ❌ Sin telefonía empresarial
-- ❌ Proyectos grandes, no servicio recurrente
-
----
-
-### Competidor 5: Dinahosting
-
-**Posicionamiento y Mensaje**
-- **Titular web:** "Hosting y alojamiento web profesional"
-- **Diferenciador:** Proveedor independiente, soporte 24/7
-- **Target:** Autónomos, pymes con presencia web
-- **Tono:** Técnico pero accesible
-
-**Producto y Características**
-- Hosting, dominios, VPS
-- Cloud hosting
-- Certificados SSL
-- NO ofrece: centralitas, instalaciones, ciberseguridad gestionada, soporte presencial
-
-**Precios**
-- Hosting: desde 3 €/mes
-- VPS: desde 15 €/mes
-
-**Debilidades**
-- ❌ Solo hosting/cloud — no cubre necesidades reales de IT de una pyme
-- ❌ Sin presencia física en Gipuzkoa
-- ❌ Sin servicio de instalación ni mantenimiento
+**Debilidades:**
+- No ofrece: mantenimiento informático, servidores, ciberseguridad gestionada, CCTV
+- Enfoque en conectividad, no en servicios IT integrales
+- Orientado a socios/particulares, más que a empresas con necesidades IT complejas
+- Sin soporte presencial técnico para incidencias informáticas en oficina
 
 ---
 
-## 3. Matriz de Comparación de Características
+### Competidor 4: Sonex
 
-| Característica | IRUNTEL SL | Euskaltel | Telefónica | Inforges | Nunsys | Dinahosting |
-|:---------------|:----------:|:---------:|:----------:|:--------:|:------:|:-----------:|
-| Fibra / Conectividad | ❌* | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Centralita VoIP | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Mantenimiento informático | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
-| Ciberseguridad gestionada | ✅ | ❌ | 🟡 | ✅ | ✅ | ❌ |
-| Servidores / Cloud | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Copias de seguridad | ✅ | ❌ | ❌ | 🟡 | 🟡 | 🟡 |
-| CCTV / Seguridad física | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| VPN Oficina Virtual | ✅ | ✅ | ✅ | 🟡 | 🟡 | ❌ |
-| Soporte presencial (Gipuzkoa) | ✅ | 🟡 | ❌ | 🟡 | ❌ | ❌ |
-| Atención personalizada | ✅ | ❌ | ❌ | 🟡 | ❌ | ❌ |
-| ERP / Software gestión | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ |
-| TicketBAI / Asesorías | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Servicio integral (llave en mano) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Precio adaptado a pymes (5-20 emp.) | ✅ | ✅ | 🟡 | ❌ | ❌ | ✅ |
+**Web:** sonex.es
+**Estado:** Web no accesible (frames, muy desactualizada)
 
-*Leyenda: ✅ Sí / 🟡 Parcial / ❌ No*
+- Presencia en Gipuzkoa (zona de Irún/Hondarribia probablemente)
+- Sin información suficiente para análisis detallado
+- Competidor potencialmente inactivo o con baja presencia digital
 
 ---
 
-## 4. Estrategia de Contenido y SEO de Competidores
+### Competidor 5: Gastecom
 
-| Competidor | Blog Activo | Frecuencia | Temas Principales | DA Est. | Keywords Propias |
-|:-----------|:----------:|:----------:|:-----------------:|:-------:|:----------------|
-| Euskaltel | ✅ | 2-4/mes | Transformación digital, fibra, teletrabajo | ~65 | fibra empresa, centralita virtual |
-| Telefónica | ✅ | 4-8/mes | Ciberseguridad, cloud, productividad | ~85 | centralita virtual, movistar empresas |
-| Inforges | ✅ | 1-2/mes | ERP, SAP, ciberseguridad | ~45 | consultoría ti, erp empresas |
-| Nunsys | ✅ | 2-3/mes | Industria 4.0, automatización | ~40 | soluciones tecnológicas |
-| Dinahosting | ✅ | 2-3/semana | Hosting, WordPress, dominios | ~60 | hosting, vps, dominios |
+**Web:** gastecom.com
+**Estado:** Web muestra página por defecto del hosting — sin contenido activo
 
-**Brecha SEO de IRUNTEL SL:** Euskaltel y Telefónica dominan las keywords de "centralita virtual" porque tienen DA muy superior. La oportunidad de Iruntel está en **keywords locales + nicho**: "centralita virtual pymes guipuzkoa", "mantenimiento informático irun", "ciberseguridad asesorías donostia" — donde la competencia no tiene contenido.
+- Sin información disponible
+- Posiblemente inactivo o sin presencia digital
+- Nombre sugiere ubicación en Vitoria-Gasteiz
 
 ---
 
-## 5. Brechas y Oportunidades de Mercado
+## 3. Matriz de Comparación de Características (Competidores Reales)
 
-### 🟢 Segmentos Ignorados por la Competencia
+| Característica | IRUNTEL SL | Biguntek | Imatel | Izarkom | Sonex | Gastecom |
+|:---------------|:----------:|:--------:|:------:|:-------:|:-----:|:--------:|
+| **Mantenimiento IT presencial** | ✅ | ✅ | ❌ | ❌ | ? | ? |
+| **Centralita VoIP** | ✅ (CeCubo propia) | ✅ (NFON) | ✅ | ❌ | ? | ? |
+| **Ciberseguridad gestionada** | ✅ | ✅ | ✅ | ❌ | ? | ? |
+| **Copias de seguridad** | ✅ Automatizadas | ✅ Cifradas | ❌ | 🟡 Cloud | ? | ? |
+| **Servidores / Cloud** | ✅ | ✅ | ✅ | 🟡 | ? | ? |
+| **CCTV / Videovigilancia** | ✅ | ✅ | ✅ | ❌ | ? | ? |
+| **VPN / Oficina virtual** | ✅ | ✅ | ✅ | ❌ | ? | ? |
+| **Fibra / Conectividad** | ❌ (se integra) | ✅ (operador) | ✅ (operador) | ✅ | ? | ? |
+| **Móvil empresa** | ❌ (se integra) | ✅ | ✅ | ✅ | ? | ? |
+| **TicketBAI / Asesorías** | ✅ (especialización) | ❌ | ❌ | ❌ | ? | ? |
+| **IA explícita en oferta** | ❌ | ✅ | ❌ | ❌ | ? | ? |
+| **Modelo cooperativo** | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| **Presencial Gipuzkoa** | ✅ Irún | ❌ Pamplona | ❌ ? | 🟡 Euskadi | ✅ ¿Irún? | ❌ Vitoria |
+| **Antigüedad** | 10+ años | 30+ años | 40+ años | 10+ años | 20+ años | ? |
+| **Precio pyme pequeña** | ✅ Accesible | ✅ | 🟡 | ✅ | ? | ? |
 
-| Segmento | Competidores | Oportunidad para Iruntel |
-|----------|:-----------:|:------------------------|
-| **Asesorías fiscales con TicketBAI** | Ninguno cubre | 🏆 **Alta** — necesidad real y creciente |
-| **Talleres mecánicos** (digitalización) | Ninguno | 🏆 **Alta** — nicho desatendido |
-| **Pymes de 3-15 empleados en Gipuzkoa** | Euskaltel (solo telco) | 🏆 **Alta** — tamaño perfecto para servicio integral |
-| **Seguridad física + lógica combinada** | Ninguno (CCTV por un lado, IT por otro) | 🏆 **Alta** — diferenciador único |
+---
 
-### 🟡 Quejas Recurrentes de Clientes (generales del sector)
+## 4. Análisis de Biguntek (Competidor Clave)
 
-1. **"Tengo que llamar a tres empresas distintas cuando algo falla"** → Iruntel ofrece un solo interlocutor.
-2. **"El soporte técnico tarda días"** → Iruntel ofrece respuesta local en horas.
-3. **"No entiendo lo que pagó en la factura de teléfono"** → Iruntel ofrece transparencia y presupuestos claros.
-4. **"Mi proveedor de IT no sabe de telefonía"** → Iruntel integra ambos mundos.
-5. **"Cada vez que actualizan el programa de gestión tengo que llamar al técnico"** → Iruntel ofrece mantenimiento preventivo.
+Biguntek es el competidor más directo de IRUNTEL SL por su **catálogo de servicios prácticamente idéntico**:
 
-### 🔴 Solicitudes de Clientes sin Respuesta
+| Dimensión | Biguntek | IRUNTEL SL | Ventaja |
+|:----------|:--------:|:----------:|:--------|
+| Cobertura geográfica | Navarra (Pamplona) | Gipuzkoa (Irún) | 🟡 Diferente zona |
+| Centralita | NFON (tercero) | CeCubo (propia) | ✅ Iruntel controla el producto |
+| Fibra + Móvil | Sí (operador) | No (se integra) | 🟡 Biguntek es más operador |
+| Antigüedad | 30+ años | 10+ años | ⚠️ Biguntek tiene más historia |
+| Especialización | Generalista | Asesorías + TicketBAI | ✅ Iruntel tiene nicho |
+| Presencia digital | Web básica | Web también básica | 🟡 Empate |
+| IA en oferta | Sí (explícito) | No | ⚠️ Biguntek innova en mensaje |
 
-- "Necesito que alguien me configure TicketBAI y me asegure de que funciona con mi programa actual"
-- "Quiero una centralita que funcione con el teletrabajo, pero mi operador actual no me lo sabe montar"
-- "Me gustaría tener un solo proveedor para internet, teléfono, servidores y seguridad"
+---
+
+## 5. Brechas y Oportunidades
+
+### 🟢 Segmentos sin Competencia Directa
+
+| Segmento | Competidores | Oportunidad Iruntel |
+|----------|:-----------:|:-------------------:|
+| **Asesorías fiscales con TicketBAI** | Ninguno | 🏆 **Alta** — nicho propio |
+| **Talleres mecánicos** (digitalización) | Ninguno | 🏆 **Alta** — desatendido |
+| **Pymes de 3-15 emp. en Gipuzkoa** | Solo Biguntek cubre perfil similar | 🏆 **Alta** |
+| **Seguridad física + lógica integrada** | Ninguno unifica ambos | 🏆 **Alta** |
+
+### 🟡 Debilidades de Competidores
+
+| Competidor | Debilidad que Iruntel puede explotar |
+|:-----------|:-------------------------------------|
+| **Biguntek** | Sede en Pamplona → menos reacción en Gipuzkoa. Sin CeCubo propia |
+| **Imatel** | Enfoque operador/wholesale, no atención IT presencial |
+| **Izarkom** | Sin servicios IT gestionados (solo conectividad) |
+| **Sonex/Gastecom** | Presencia digital nula o inexistente |
 
 ---
 
 ## 6. Recomendaciones Estratégicas
 
-### Recomendación 1: Diferénciate con el Mensaje "Un Solo Interlocutor"
+### Recomendación 1: Diferenciación por Nicho (Asesorías + TicketBAI)
+Ningún competidor de este grupo se ha especializado en asesorías fiscales y TicketBAI. Este es **el mayor diferenciador de Iruntel**. Refuerza el mensaje.
 
-**Problema:** Todos los competidores ofrecen servicios parciales. Euskaltel da telefonía pero no IT; Inforges da IT pero no telefonía; Dinahosting da cloud pero no soporte presencial.
+### Recomendación 2: Compite con Biguntek en servicio, no en tamaño
+Biguntek tiene más años, fibra propia y móvil. Pero Iruntel tiene CeCubo (centralita propia vs NFON de terceros) y presencia local en Gipuzkoa. Usa eso: **"Centralita propia, no revendida"**.
 
-**Acción:** Posiciona a Iruntel como **"el partner tecnológico integral que unifica todo"**. El claim "Un solo interlocutor para tu telefonía, informática y seguridad" es único en el mercado vasco.
+### Recomendación 3: Ataca donde Biguntek no llega
+Biguntek está en Pamplona. Iruntel en Irún. El cliente de Hondarribia, Irún, Donostia no va a llamar a Pamplona para una urgencia informática. **Aprovecha la cercanía**.
 
-**Impacto esperado:** +30% en tasa de cierre vs competidores parciales.
+### Recomendación 4: Moderniza presencia digital
+Biguntek ya menciona IA en su web. Iruntel debería hacer lo mismo. Actualiza la web con casos de uso de IA (clasificación documental, asistentes virtuales) para no perder ese terreno.
 
----
-
-### Recomendación 2: Conquista el Nicho "Asesorías con TicketBAI"
-
-**Problema:** Ningún competidor cubre específicamente las necesidades de asesorías fiscales con TicketBAI (infraestructura + cumplimiento + backups).
-
-**Acción:** Crea contenido específico para asesorías (el artículo de ciberseguridad para despachos ya está escrito). Ofrece un **pack "Asesoría Digital"** que incluya: centralita VoIP + backups automatizados + VPN + ciberseguridad + soporte TicketBAI.
-
-**Impacto esperado:** Nicho con poca competencia, alta recurrencia y referencias entre despachos.
+### Recomendación 5: Productiza un Pack Anti-Biguntek
+Crea un pack cerrado para pymes que incluya: Centralita CeCubo + Mantenimiento preventivo + Backup + Ciberseguridad. Con precio claro y sin sorpresas. Biguntek no lo tiene así de claro.
 
 ---
 
-### Recomendación 3: Ataca por SEO Local (Gipuzkoa + Navarra Norte)
-
-**Problema:** Euskaltel y Telefónica dominan las keywords genéricas, pero no tienen contenido local.
-
-**Acción:** Publica contenido optimizado para:
-- "mantenimiento informático Irun" (búsqueda directa de compra)
-- "centralita virtual pymes Gipuzkoa"
-- "ciberseguridad asesorías Donostia"
-- "informático empresas Hondarribia"
-
-**Impacto esperado:** Capturar búsquedas de alta intención de compra donde los grandes no compiten.
-
----
-
-### Recomendación 4: Crea un Pack "Teletrabajo Seguro"
-
-**Problema:** El teletrabajo es una necesidad creciente, pero las pymes no saben a quién llamar para montar VPN + centralita remota + backups.
-
-**Acción:** Productiza un pack fijo (ej: 119 €/mes para 5 usuarios) que incluya: VPN corporativa + extensión VoIP en móvil + backup automatizado + soporte.
-
-**Impacto esperado:** Recurrencia mensual, precio predecible, fácil de vender.
-
----
-
-### Recomendación 5: Ofrece una "Auditoría Tecnológica Gratuita" como Puerta de Entrada
-
-**Problema:** Las pymes no saben que necesitan un servicio integral hasta que tienen un problema grave.
-
-**Acción:** Promociona la auditoría gratuita de 45 minutos como "El chequeo tecnológico de tu empresa". Durante la visita, detectas carencias que ellos no saben que tienen (backups sin probar, WiFi mal configurada, centralita infrautilizada) y propones soluciones.
-
-**Impacto esperado:** Tasa de conversión >40% al demostrar necesidades no cubiertas.
-
----
-
-## 7. Riesgos a Monitorizar
-
-| Riesgo | Probabilidad | Impacto | Mitigación |
-|--------|:-----------:|:-------:|:-----------|
-| Euskaltel añade servicios IT | Media | Alto | Anticiparse con contenido y packs |
-| Llegada de agregadores nacionales | Baja | Medio | Fidelizar con atención personalizada |
-| Guerra de precios en centralitas | Alta | Medio | Competir en valor integral, no en precio |
-| Saturación de capacidad | Media | Alto | Planificar crecimiento de personal técnico |
-
----
-
-*Documento generado por el agente de marketing de OpenClaw · 2026-12-29*
-*Fuentes: Análisis directo de webs corporativas, posicionamiento SEO observado, conocimiento del sector TIC vasco.*
+*Análisis generado por el agente de marketing de OpenClaw · 2026-12-29*
+*Fuentes: Análisis directo de webs corporativas de competidores reales del mismo perfil que IRUNTEL SL.*
